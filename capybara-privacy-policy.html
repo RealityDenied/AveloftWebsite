@@ -67,7 +67,8 @@
               <li><strong>Game progress and settings:</strong> stored on your device</li>
               <li><strong>Anonymous player identifier:</strong> created by Unity Authentication, a Unity service, when the Application signs you in anonymously</li>
               <li><strong>Device and usage information:</strong> such as IP address, device model, operating system and ad interactions, processed by the ad and game service providers</li>
-              <li><strong>Advertising identifier:</strong> may be used for players aged 13 or over. The Application tells its ad provider not to use it for children.</li>
+              <li><strong>Advertising identifier:</strong> may be used to personalise ads, as described under <a href="#ads">Advertising</a>. The Application tells its ad provider not to use it for children.</li>
+              <li><strong>Country code:</strong> read from your phone’s mobile network, SIM or region setting to decide whether to ask about personalised ads. No location permission is used.</li>
               <li><strong>Purchases:</strong> in-app purchases are processed by Google Play. The Service Provider does not receive your card or bank details.</li>
             </ul>
             <p>The Application may send reminder notifications, which are scheduled on your device. You can turn them off in your device settings.</p>
@@ -76,7 +77,13 @@
           <section id="ads">
             <h2>Advertising and In-App Purchases</h2>
             <p>The Application is supported by advertising delivered through Unity LevelPlay and Unity Ads. It shows full-screen ads between dishes and optional rewarded ads that you can choose to watch.</p>
-            <p>For players aged 13 or over, ads may be personalised where permitted by law, using the advertising identifier and other device information. You can delete or reset your advertising ID in your Android settings. For children, see <a href="#children">Children</a>.</p>
+            <p>How ads are chosen depends on your age and country:</p>
+            <ul>
+              <li><strong>Children under 13:</strong> ads are not personalised. See <a href="#children">Children</a>.</li>
+              <li><strong>In the European Economic Area, the United Kingdom and Switzerland:</strong> players aged 16 or over are asked whether ads may be personalised, and can change the answer under Settings, then Ad choices. Players aged 13 to 15 do not get personalised ads.</li>
+              <li><strong>Elsewhere, players aged 13 or over:</strong> ads may be personalised where permitted by law, using the advertising identifier and other device information.</li>
+            </ul>
+            <p>You can also delete or reset your advertising ID in your Android settings.</p>
             <p>The Application also offers optional in-app purchases, processed by Google Play.</p>
           </section>
 
@@ -146,7 +153,8 @@
             <ul>
               <li>the player is a child and the content is child-directed;</li>
               <li>there is no consent to personalised advertising;</li>
-              <li>the device advertising identifier must not be used.</li>
+              <li>the device advertising identifier must not be used;</li>
+              <li>only ad SDKs certified under Google Play’s Families programme may be used.</li>
             </ul>
             <p>Children may still see ads, but these are not meant to be based on their interests or activity. Some technical information, such as IP address and device details, is still processed to deliver ads and run the game, and an anonymous player identifier is still created.</p>
             <p>The Application does not ask children for their name, contact details or other information that directly identifies them. Parents and guardians should supervise play and can control in-app purchases through Google Play settings.</p>
